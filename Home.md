@@ -1,0 +1,2 @@
+# Documentation Samples
+Welcome to the DocumentationSamples Repository. This wiki contains several documents I've authored while abstracting out any propietary content of any of my places of employment.
