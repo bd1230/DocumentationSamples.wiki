@@ -4,10 +4,11 @@
 ### Description
 The Unit Of Work pattern as I've used it is what is applied as a way of maintaining consistency of state when performing transactions at scale in an enterprise web application. The pattern is applied to an API that consists primarily of Objects and Object Collections (simplified as Collections). The Unit Of Work is made up of a baseline set of events that can be applied to every Object and Collection. The events themselves are context driven through extremely simple and straightforward logical steps for which a common set of logic is applied.
 
-* Create
-* Validate
-* Save
-* Delete
+The following are the basic events that the software needs to be able to support:
+* Data Creation
+* Data Validation
+* Data Saving
+* Data Deletion
 
 Units of work for Singular Objects:
 * OnAdd
