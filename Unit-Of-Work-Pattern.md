@@ -1,3 +1,5 @@
+
+
 # Unit Of Work Pattern
 ## As applied to an enterprise software platform
 
@@ -29,3 +31,5 @@ Units of work for Collections of Objects:
 * WithValidate
 * AnteSave
 * PostSave
+
+![EventsAndActions](https://github.com/bd1230/DocumentationSamples/assets/5808984/268c2c85-4c50-441f-97d9-05976b7fd3ff)
