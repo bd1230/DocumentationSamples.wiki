@@ -6,9 +6,12 @@ The Unit Of Work pattern as I've used it is what is applied as a way of maintain
 
 The following are the basic events that the software needs to be able to support:
 * Data Creation
+* Data Deletion
+* Data Updates
+* Data Schema Administration
 * Data Validation
 * Data Saving
-* Data Deletion
+
 
 Units of work for Singular Objects:
 * OnAdd
