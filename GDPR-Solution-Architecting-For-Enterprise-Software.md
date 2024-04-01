@@ -8,9 +8,19 @@ https://gdpr-info.eu/
 The specific solution presented within this page covers Article 17 of the GDPR statute - Right To Erasure (more popularly known as _"The Right To Be Forgotten"_) which can be found here:
 https://gdpr-info.eu/art-17-gdpr/
 
-Introduction
+## Introduction
 
 As an initial matter it is important to note that the GDPR statute is both very well defined, but also structured in a flexible way that allows software companies to address the responsibilities it specifies as long as care is taken when interpreting the statute and planning a solution. My personal opinion and experiences are that a well structured and well resourced team can very easily plan for and address effectively the challenge of crafting solutions that meet the requirements as defined in the statute.
+
+## Overall Process
+1. Initial requirement gathering and validation
+2. Data location and verification
+3. Determine technical approach to solution, which should include interface(s)
+4. Perform development, testing and roll out as per standard release planning
+4. Evaluate future development potential and capabilities
+
+### Initial Steps
+
 
 There are some initial steps that have to be done prior to evaluating possible solutions that will properly handle the obligations of this statute. In some organizations this can be handled by the Product team, in others this can be handled by Software Architects:
 1. The personal data covered by the statute needs to be well defined, have a catalogued location physically and/or virtually. 
