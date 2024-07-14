@@ -16,7 +16,7 @@ As an initial matter it is important to note that the GDPR statute is both very 
 1. Initial requirement gathering and validation
 2. Data location and verification
 3. Technical approach to solution
-4. Perform development, testing and roll out as per standard release planning
+4. Perform development, testing and release
 5. Evaluate future development potential and capabilities
 
 ### Requirements gathering and validation
@@ -47,3 +47,27 @@ Given the resulting spreadsheet identifying primarily database data that needed 
 3. Any processing that cannot occur should be documented and it should be clear to the end user that such steps are manual and must be taken to conform to the regulatory requirements
 4. The processing tables/procedures should be documented to allow them to be adjusted and customized for software users who have made database modifications and are storing data covered by the regulation that are not immediately known to the software company's internal teams.
 5. With the assumption that third parties may need to be notified but cannot always be immediately due to requirements of additional research and due diligence some key data should not be deleted permanently and should instead be preserved in a single database location where data is aged out at the 30-day mark to maintain compliance with the GDPR regulation and allow flexibility in contacting and forwarding requests along to the relevant third parties as required by the regulation
+
+### Perform development, testing and release
+
+Development, aside from prototyping, was done by RnD teams running an Agile software development process over the course of several sprints at which point the following items were completed:
+1. Several Database Tables
+2. Several Database Stored Procedures
+3. Several API file change(s)
+4. Several interface pages and menu changes were added to account for making GDPR requests
+5. Several Unit and UI test cases were written and tested with successfully
+6. Any manual steps were defined as out of scope for being addressed through the software and were documented for manual handling as well as future development
+
+Release was done selectively given that this was completed before the regulation took effect and was done on a "by request" basis. Packaging was done by the internal RnD team and the Services team delivered and requested package deployments depending on environment infrastructure location, as well as assisting in any minimal code retrofits as required. Customizations to processes or data were done also on a "by request" basis and consulting was limited to "how to modify the technical components of this package/release" and did not include any guidance on compliance requirements which was to be deferred to dedicated GDPR consultants and legal teams.
+
+### Evaluate future development potential and capabilities
+
+Feedback was solicited internally and externally and the following feature requests were analyzed and deemed useful for future development:
+1. Additional flexibility with text/descriptions on outward facing text with regards to regulatory requirements, including additional fields of text available
+2. Interface improvements and interface adjustments to account for modifying data tables associated with the "Right To Be Forgotten" process to allow for data to be modified without having to do so in a script or against the database but instead against an interface (with some limits on removing data so as to not allow existing data to no longer be captured and processed)
+
+## Notes and takeaways
+
+* The process benefitted from having input from key stakeholders and client-facing technical staff 
+* Technical staff being required to read the GDPR regulation was helpful as it resulted in less questions and more useful questions to be asked of legal staff and consultants, which was noted by those staff
+* Handling processing primarily in the database allowed performance to be tuned better than might be possible when dealing with multiple layers of the stack. In this way the architecture contributed to the processing being simpler to address and adjust in the future
